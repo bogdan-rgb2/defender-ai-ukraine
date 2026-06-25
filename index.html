@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DefenderAIUkraine — Концепція AI-Системи Підтримки Оборонних Рішень</title>
+    <style>
+        :root {
+            --primary-color: #2b3a2a;
+            --secondary-color: #4a5d4e;
+            --accent-color: #8c7853;
+            --bg-color: #f4f6f4;
+            --card-bg: #ffffff;
+            --text-color: #222222;
+            --border-color: #e0e6e0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: #ffffff;
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 5px solid var(--accent-color);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            background-color: var(--card-bg);
+            padding: 35px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-left: 5px solid var(--secondary-color);
+        }
+
+        .section-accent {
+            border-left-color: var(--accent-color);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            color: var(--secondary-color);
+            font-size: 1.3rem;
+            margin: 20px 0 10px 0;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        ul, ol {
+            margin-left: 25px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border: 1px solid var(--border-color);
+        }
+
+        th {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9faf9;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: white;
+            padding: 4px 8px;
+            font-size: 0.85rem;
+            border-radius: 4px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .highlight-box {
+            background-color: #f0f4f0;
+            border: 1px dashed var(--secondary-color);
+            padding: 20px;
+            border-radius: 6px;
+            margin: 20px 0;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: var(--primary-color);
+            color: white;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <span class="badge">НАВЧАЛЬНИЙ ПРОЄКТ — AI В ВІЙСЬКОВІЙ СФЕРІ</span>
+        <h1>DefenderAIUkraine</h1>
+        <p>Аналітична платформа підтримки оборонних рішень на основі штучного інтелекту</p>
+    </header>
+
+    <div class="container">
+
+        <div class="section">
+            <h2>1. Опис проблеми та її актуальність</h2>
+            <p>У сучасній війні інформація стала критичним ресурсом. Щодня військові структури отримують гігантські обсяги мультимодальних даних: супутникові знімки, аерофотозйомка, дані з відкритих джерел (OSINT), соціальні мережі, радіоперехоплення та звіти розвідки. Кількість цих даних вимірюється тисячами терабайтів по всій лінії фронту.</p>
+            
+            <h3>У кого виникає проблема?</h3>
+            <ul>
+                <li><strong>Аналітики розвідувальних центрів:</strong> зазнають критичного перевантаження під час рутинного збору та верифікації даних.</li>
+                <li><strong>Штаби ЗСУ оперативного та стратегічного рівнів:</strong> змушені приймати рішення в умовах дефіциту часу на аналіз суперечливих даних.</li>
+                <li><strong>Оператори безпілотних систем та центри моніторингу:</strong> потребують миттєвої сегрегації важливих сигналів від інформаційного шуму.</li>
+            </ul>
+
+            <h3>Чому це важливо та як вирішується сьогодні?</h3>
+            <p>Без AI інформація аналізується класичним ручним підходом. Аналітики самостійно вичитують переписки, переглядають гігабайти відео з дронів, звіряють координати. Це призводить до людського фактора (втома, стрес, емоційність), пропуску важливих деталей та затримок у звітності. AI покликаний автоматизувати рутину, залишаючи людині фінальну валідацію.</p>
+            
+            <div class="highlight-box">
+                <strong>Межі автономії:</strong> AI не має права самостійно приймати критичні рішення. Концепція проекту базується на жорсткому принципі <strong>Human-in-the-Loop (Людина в контурі управління)</strong>. Остаточний висновок робиться виключно уповноваженими фахівцями служб безпеки.
+            </div>
+        </div>
+
+        <div class="section section-accent">
+            <h2>2. Архітектура та функціонал DefenderAIUkraine</h2>
+            <p><strong>DefenderAIUkraine</strong> — це внутрішня аналітична платформа підтримки рішень, яка збирає, очищує, класифікує та узагальнює дані з відкритих та внутрішніх джерел за допомогою моделей штучного інтелекту.</p>
+            
+            <h3>Ключові завдання системи:</h3>
+            <ul>
+                <li><strong>Моніторинг простору:</strong> Цілодобова фільтрація новин, логістичних маркерів, повідомлень про ризики.</li>
+                <li><strong>Комп'ютерний зір (Computer Vision):</strong> Автоматичне виявлення змін на супутникових знімках та картах (руйнування, нові об'єкти, переміщення техніки).</li>
+                <li><strong>Генерація звітів (LLM):</strong> Автоматичне створення аналітичних довідок, дайджестів та оцінок ризиків українською мовою.</li>
+                <li><strong>Пошук природною мовою:</strong> Можливість робити запити типу: <em>«Покажи всі повідомлення про зміни логістичної інфраструктури у секторі Х за останні 30 днів»</em>.</li>
+            </ul>
+
+            <h3>Використовувані типи даних:</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Тип даних</th>
+                        <th>Джерела отримання</th>
+                        <th>Роль AI-моделі</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Текстові дані</strong></td>
+                        <td>Новини, соцмережі, офіційні звіти, переписки</td>
+                        <td>Класифікація тематики, виявлення сутностей (NER), резюмування</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Візуальні дані</strong></td>
+                        <td>Супутникові знімки, фото/відео з БПЛА</td>
+                        <td>Об'єктна детекція, аналіз часових змін (Change Detection)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Внутрішні дані</strong></td>
+                        <td>Архіви звітів, довідкові бази знань</td>
+                        <td>Контекстне навчання моделей (RAG), аналіз аномалій</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>3. Етичні ризики та мапа відповідальності</h2>
+            <p>Впровадження AI у сфері безпеки вимагає сувого дотримання етичних норм та контролю помилок.</p>
+            
+            <h3>Ключові етичні ризики:</h3>
+            <ol>
+                <li><strong>Порушення приватності:</strong> Збір нерелевантних персональних даних під час OSINT-моніторингу. <br><em>Мінімізація:</em> Впровадження автоматичного анонімізування та видалення ПІБ/контактів цивільних осіб на етапі очищення даних.</li>
+                <li><strong>Надмірна довіра до AI (Automation Bias):</strong> Ризик сприйняття згенерованого звіту як істини без перевірки сировини.<br><em>Мінімізація:</em> Обов'язкове маркування кожного висновку рівнем впевненості моделі (Confidence Score) та посиланнями на першоджерела.</li>
+                <li><strong>Упередженість джерел (Data Bias):</strong> Ризик маніпуляції з боку ворожих дезінформаційних кампаній.<br><em>Мінімізація:</em> Крос-валідація інформації за декількома незалежними каналами.</li>
+            </ol>
+
+            <h3>Мапа відповідальності учасників:</h3>
+            <ul>
+                <li><strong>Технічна команда (Розробники):</strong> Відповідає за якість алгоритмів, архітектуру моделей, мінімізацію галюцинацій та кіберзахист платформи.</li>
+                <li><strong>Організація, що впроваджує систему (Державна установа/Штаб):</strong> Відповідає за визначення рівнів доступу, навчання персоналу, регулярні внутрішні аудити.</li>
+                <li><strong>Аналітик (Оператор системи):</strong> Несе особисту відповідальність за фінальне затвердження звітів та ухвалення рішень на основі аналітики.</li>
+            </ul>
+        </div>
+
+        <div class="section section-accent">
+            <h2>4. Спосіб оцінювання системи та критерії успіху</h2>
+            <p>Для перевірки ефективності розробленої концепції впроваджується метрика порівняльного аналізу (A/B тестування на історичних даних):</p>
+            <ul>
+                <li><strong>Швидкість роботи:</strong> Цільовий показник — скорочення часу обробки інформації та створення звітів на <strong>50–80%</strong> порівняно з суто людською аналітикою.</li>
+                <li><strong>Точність аналізу:</strong> Оцінюється рівень True Positive / False Positive результатів об'єктної детекції та класифікації.</li>
+                <li><strong>Валідація меж компетентності:</strong> Система має автоматично відмовлятися від формування висновків (дати відповідь «Недостатньо надійних даних»), якщо рівень суперечливості джерел перевищує критичний поріг.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>© 2026 Концепт системи DefenderAIUkraine. Розроблено в рамках курсу з впровадження систем штучного інтелекту.</p>
+    </div>
+
+</body>
+</html>
